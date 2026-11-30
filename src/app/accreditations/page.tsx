@@ -5,9 +5,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Accreditations & Trust | MCS, Heat Geek, Gas Safe, Which? Trusted",
+  title: "Our Accreditations | MCS, Heat Geek & Gas Safe",
   description:
-    "The accreditations behind PlumbGas Renewables: MCS certification, Heat Geek training, Gas Safe registration, Which? Trusted Trader endorsement and Octopus Energy partnership, and what each one actually guarantees you.",
+    "MCS certification, Heat Geek training, Gas Safe registration, Which? Trusted Trader and Octopus Energy partnership, and what each one guarantees you.",
   alternates: { canonical: "/accreditations" },
 };
 

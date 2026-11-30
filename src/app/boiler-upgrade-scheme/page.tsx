@@ -9,7 +9,7 @@ import HeatGeekEstimateSection from "@/components/heatgeek/HeatGeekEstimateSecti
 export const metadata: Metadata = {
   title: "£7,500 Boiler Upgrade Scheme Grant Explained | Staffordshire",
   description:
-    "Plain-English guide to the £7,500 Boiler Upgrade Scheme heat pump grant for Staffordshire homeowners: who qualifies, how it works, and how we claim it for you so it comes straight off your quote.",
+    "Who qualifies for the £7,500 Boiler Upgrade Scheme heat pump grant, how it works, and how we claim it for you so it comes straight off your quote.",
   alternates: { canonical: "/boiler-upgrade-scheme" },
   openGraph: {
     title: "The £7,500 Heat Pump Grant, Explained Simply",

@@ -1,46 +1,46 @@
-Week of 2026-11-25
+Week of 2026-11-30
 
-Morning Jon. Week to 23 November.
+Morning Jon. A correction first.
 
-BOILER WORK IS THE STORY
+THESE NUMBERS ARE MONTHLY, NOT WEEKLY
 
-Your boiler installation page went from 135 appearances to 212 in a week, at
-position 43. Shown a lot, clicked rarely, which is how a page looks when
-Google trusts the topic but not the page. "Boiler installation in Stafford"
-was seen 52 times, "boiler engineer Uttoxeter" 54, Cannock 21.
+I checked how the data is pulled. It asks Google for the last 28 days, not the
+last 7. So every figure I have sent you, leads included, has been a rolling
+month. When I wrote "2 leads" I should have written "2 leads in 28 days". The
+trends were real but far slower than I implied, because each week's figures
+overlap the week before by 27 days.
 
-My changes to it went live Sunday, after this data, so next Monday is the
-first honest read on whether they worked.
+It matters most for leads. By the site's own tracking you get roughly 1 to 3
+enquiries a month, not a week. Sorry for muddling that. I can switch the pull
+to a true week, but that means changing a file these automatic runs may not
+touch, so I need your say-so.
 
-Lichfield turned a corner: 106 appearances, position 15, first click. The home
-page took 4 clicks and moved from 28 to 24 to 21 in three weeks. Thirteen
-clicks, 121 sessions, 2 leads.
+THE LAST 28 DAYS
 
-Sessions slid from 166 to 121 over five weeks while leads held at 2 or 3, so
-that is junk traffic draining, not real people leaving.
+The home page took 7 clicks from 331 appearances at position 24, the strongest
+page you have. Lichfield 110 appearances at 18, Cheadle 75 at 19. Boiler
+installation holds 212 at 43. Heat pump installation and servicing now show
+too, 173 and 84. Fourteen clicks, 126 sessions, 1 lead.
 
-NO CHANGES THIS WEEK
+WHAT I CHANGED
 
-Deliberately. Five edits went live Sunday, and touching those pages again now
-means never knowing which change did what. One clean week first.
+Five pages had titles and descriptions too long for Google, so it cut them off
+mid sentence. I fixed the five busiest, your home page among them: it takes
+its description from a site-wide setting that ran to 204 characters where 155
+is the limit. Another dozen smaller pages need the same and I will work
+through them. I am leaving the cost guide alone, it is at number one.
 
 BACKLINK MOVES THIS WEEK
 
-1. Worth half an hour: check where your listings point. MCS, Gas Safe, Heat
-Geek, any merchant profile. If one points at plumbgas.services instead of this
-site, you are handing a strong link to the wrong address.
+1. The Google Business Profile for PG Renewables is still not set up. Biggest
+thing left, and free.
 
-2. Cannock sees that page 21 times a week at position 90: demand, no foothold.
-Try its community groups or the district business directory:
-"Hi, I'm Jon from PG Renewables. We fit boilers and heat pumps across Cannock.
-Could I be listed, or write a short piece on the £7,500 grant for local homes?
+2. Heat Geek publish installer stories and you are Heat Geek trained:
+"Hi, I'm Jon at PG Renewables, Heat Geek trained, installing across
+Staffordshire. Would you feature one of our installs? Happy to send photos.
 https://www.plumbgasrenewables.services"
 
-Seven drafts still wait in your SEO tab, none new since 28 October. I found
-why: the Wednesday job that writes them is cut off at 60 seconds, not long
-enough to write an article. It timed out again this morning. The fix means
-changing a file I am not allowed to touch on these automatic runs, so say the
-word and I will do it as a normal job.
+Seven drafts still wait, none new since 28 October because that job times
+out. Say the word and I will fix it.
 
-Still no AI answers figure: Search Console, Performance, Generative AI
-report.
+Still no AI answers figure: Search Console, Performance, Generative AI.

@@ -9,9 +9,9 @@ import LocalAreaLinks from "@/components/LocalAreaLinks";
 const SITE_URL = "https://www.plumbgasrenewables.services";
 
 export const metadata: Metadata = {
-  title: "Heat Pump Servicing & Maintenance Staffordshire | Annual Service",
+  title: "Heat Pump Servicing Staffordshire | Annual Service",
   description:
-    "Annual air source heat pump servicing and maintenance across Staffordshire. Protect your manufacturer warranty, keep efficiency high and catch problems early, local Gas Safe & MCS accredited engineers, care plans available.",
+    "Annual air source heat pump servicing across Staffordshire, any brand. Protects your manufacturer warranty and keeps running costs down. Care plans too.",
   alternates: { canonical: "/services/heat-pump-servicing" },
   openGraph: {
     title: "Heat Pump Servicing & Maintenance in Staffordshire",

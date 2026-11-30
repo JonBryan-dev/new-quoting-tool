@@ -16,11 +16,11 @@ const SITE_URL = "https://www.plumbgasrenewables.services";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Heat Pump Installation Stafford & Staffordshire | PG Renewables",
+    default: "Heat Pump Installation Staffordshire | PG Renewables",
     template: "%s | PlumbGas Renewables",
   },
   description:
-    "Free heat loss surveys and air source heat pump installation across Staffordshire. £7,500 Boiler Upgrade Scheme grant handled for you. MCS & Gas Safe engineers, Which? Trusted Traders, 4.9★ on Trustpilot.",
+    "Free heat loss surveys and air source heat pump installation across Staffordshire. The £7,500 grant handled for you. MCS and Gas Safe, 4.9 on Trustpilot.",
   keywords: [
     "air source heat pump Staffordshire",
     "heat pump installation Stafford",
