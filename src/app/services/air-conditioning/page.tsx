@@ -10,7 +10,7 @@ const SITE_URL = "https://www.plumbgasrenewables.services";
 export const metadata: Metadata = {
   title: "Air Conditioning Installation | Stafford & Staffordshire",
   description:
-    "Home air conditioning across Stafford, Stone and Staffordshire that cools in summer and heats in winter. Quiet, efficient units sized properly for the room. Call for a free quote.",
+    "Home air conditioning across Stafford, Cannock, Lichfield and Staffordshire. Cools in summer, heats in winter, sized properly for the room. Free quote.",
   alternates: { canonical: "/services/air-conditioning" },
   openGraph: {
     title: "Home Air Conditioning in Staffordshire",

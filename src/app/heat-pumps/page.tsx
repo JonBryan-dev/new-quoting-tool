@@ -10,7 +10,7 @@ import HeatGeekEstimateSection from "@/components/heatgeek/HeatGeekEstimateSecti
 export const metadata: Metadata = {
   title: "Air Source Heat Pump Installers Staffordshire | £7,500 Grant",
   description:
-    "MCS-accredited air source heat pump installers covering the whole of Staffordshire, Stafford, Stone, Cannock, Lichfield, Stoke-on-Trent and more. Free heat loss survey, £7,500 Boiler Upgrade Scheme grant handled for you.",
+    "MCS-accredited air source heat pump installers across Staffordshire. Free heat loss survey, then a fixed price with the £7,500 grant taken off.",
   alternates: { canonical: "/heat-pumps" },
   openGraph: {
     title: "Air Source Heat Pump Installation Across Staffordshire",

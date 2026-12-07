@@ -13,7 +13,7 @@ const SITE_URL = "https://www.plumbgasrenewables.services";
 export const metadata: Metadata = {
   title: "Heat Pumps at Boiler Prices in Staffordshire | ZeroDisrupt",
   description:
-    "Heat Geek's ZeroDisrupt has changed the maths: we can now install a heat pump in Staffordshire from around £3,000, the same price as a new gas boiler, with lower bills every month. Get your instant estimate.",
+    "Heat Geek's ZeroDisrupt means we can install a heat pump in Staffordshire from around £3,000, the same price as a new gas boiler. Get an instant estimate.",
   alternates: { canonical: "/zerodisrupt" },
   openGraph: {
     title: "A heat pump for the price of a gas boiler, now in Staffordshire",

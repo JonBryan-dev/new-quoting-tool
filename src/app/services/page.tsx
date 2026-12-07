@@ -7,7 +7,7 @@ import {
 export const metadata: Metadata = {
   title: "Our Services | Heat Pumps, Air Con, Surveys & Boilers",
   description:
-    "Everything PlumbGas Renewables does across Staffordshire: air source heat pump installation, free heat loss surveys, servicing, underfloor heating, air conditioning and boiler installation.",
+    "Everything we do across Staffordshire: heat pump installation, free heat loss surveys, servicing, underfloor heating, air conditioning and boilers.",
   alternates: { canonical: "/services" },
 };
 

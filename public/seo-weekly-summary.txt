@@ -1,46 +1,46 @@
-Week of 2026-11-30
+Week of 2026-12-07
 
-Morning Jon. A correction first.
+Morning Jon. All figures below are the last 28 days, as explained last week.
 
-THESE NUMBERS ARE MONTHLY, NOT WEEKLY
+STAFFORD AND THE SERVICE PAGES ARE SHOWING UP
 
-I checked how the data is pulled. It asks Google for the last 28 days, not the
-last 7. So every figure I have sent you, leads included, has been a rolling
-month. When I wrote "2 leads" I should have written "2 leads in 28 days". The
-trends were real but far slower than I implied, because each week's figures
-overlap the week before by 27 days.
+Your Stafford heat pump page appeared 181 times at position 18, the first time
+it has shown in the top ten pages. Heat pump installation is now the busiest
+service page at 236 appearances, and Lichfield holds 115 at position 21. The
+home page took 6 of the 15 clicks from 372 appearances.
 
-It matters most for leads. By the site's own tracking you get roughly 1 to 3
-enquiries a month, not a week. Sorry for muddling that. I can switch the pull
-to a true week, but that means changing a file these automatic runs may not
-touch, so I need your say-so.
+Visits jumped from 126 to 173 and visitors from 119 to 168, the first real rise
+since October. One enquiry in the 28 days.
 
-THE LAST 28 DAYS
+NEW: PEOPLE ARE SEARCHING FOR AIR CONDITIONING
 
-The home page took 7 clicks from 331 appearances at position 24, the strongest
-page you have. Lichfield 110 appearances at 18, Cheadle 75 at 19. Boiler
-installation holds 212 at 43. Heat pump installation and servicing now show
-too, 173 and 84. Fourteen clicks, 126 sessions, 1 lead.
+A cluster appeared that was not there before: air conditioning Cannock,
+Lichfield, Uttoxeter, and an air con recharge in Newcastle under Lyme. Small
+numbers so far and poor positions, around 60. You already have air con pages
+for Cannock and Lichfield, so the demand has somewhere to land.
 
 WHAT I CHANGED
 
-Five pages had titles and descriptions too long for Google, so it cut them off
-mid sentence. I fixed the five busiest, your home page among them: it takes
-its description from a site-wide setting that ran to 204 characters where 155
-is the limit. Another dozen smaller pages need the same and I will work
-through them. I am leaving the cost guide alone, it is at number one.
+Five more descriptions that Google was cutting off: air conditioning, the heat
+pump hub, boiler servicing, ZeroDisrupt and the services page. The air con one
+now names Cannock and Lichfield, where this week's searches came from. Six
+pages still need the same and I will keep working through them. One correction:
+I said about a dozen last week, the true figure is six, because my check had
+counted social media titles that do not affect Google.
 
 BACKLINK MOVES THIS WEEK
 
-1. The Google Business Profile for PG Renewables is still not set up. Biggest
-thing left, and free.
+1. Octopus Energy. You list them as a partner, and they publish installer
+listings:
+"Hi, I'm Jon at PG Renewables, an MCS heat pump installer in Staffordshire and
+an Octopus partner. Are we listed in your installer directory? Happy to supply
+details. https://www.plumbgasrenewables.services"
 
-2. Heat Geek publish installer stories and you are Heat Geek trained:
-"Hi, I'm Jon at PG Renewables, Heat Geek trained, installing across
-Staffordshire. Would you feature one of our installs? Happy to send photos.
-https://www.plumbgasrenewables.services"
+2. Swap links with one trade you already work alongside, an electrician or EPC
+assessor. Two sentences on each other's sites, takes one phone call, and it is
+a proper local link.
 
-Seven drafts still wait, none new since 28 October because that job times
-out. Say the word and I will fix it.
+Seven drafts still waiting, none new since 28 October because that job times
+out. Still happy to fix it on your say-so.
 
 Still no AI answers figure: Search Console, Performance, Generative AI.

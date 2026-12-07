@@ -9,7 +9,7 @@ const SITE_URL = "https://www.plumbgasrenewables.services";
 export const metadata: Metadata = {
   title: "Boiler Repairs & Servicing | Stafford, Stone, Uttoxeter",
   description:
-    "Gas boiler repairs and annual servicing across Stafford, Stone, Uttoxeter and Staffordshire from the Gas Safe team behind PlumbGas Services, looking after local boilers since 2003.",
+    "Gas boiler repairs and annual servicing across Stafford, Stone, Uttoxeter and the rest of Staffordshire, from Gas Safe engineers local since 2003.",
   alternates: { canonical: "/services/boiler-servicing" },
   openGraph: {
     title: "Boiler Repairs & Servicing in Staffordshire",
