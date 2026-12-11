@@ -4,6 +4,8 @@ import {
   ArrowRight, Award, Check, ClipboardCheck, Home, Phone,
   Ruler, Thermometer, TrendingDown, X,
 } from "lucide-react";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import { OG_BASE } from "@/lib/og";
 
 const SITE_URL = "https://www.plumbgasrenewables.services";
 
@@ -13,6 +15,7 @@ export const metadata: Metadata = {
     "Book a free heat pump survey in Stafford or anywhere in Staffordshire. Room-by-room heat loss calculations, MCS-certified, no obligation, takes 45 minutes.",
   alternates: { canonical: "/services/heat-loss-surveys" },
   openGraph: {
+    ...OG_BASE,
     title: "Heat Loss Surveys & System Design, the PlumbGas Renewables way",
     description:
       "Why a room-by-room heat loss survey is the difference between a heat pump that saves money and one that doesn't.",
@@ -77,13 +80,7 @@ export default function HeatLossSurveysPage() {
       {/* Hero */}
       <section className="bg-gradient-to-br from-[#0c3560] via-[#144E82] to-[#4e7522] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
-          <nav className="text-sm text-blue-200 mb-4">
-            <Link href="/" className="hover:text-white">Home</Link>
-            <span className="mx-2">/</span>
-            <Link href="/services" className="hover:text-white">Services</Link>
-            <span className="mx-2">/</span>
-            <span className="text-white">Heat Loss Surveys</span>
-          </nav>
+          <Breadcrumbs items={[{ label: "Services", href: "/services" }, { label: "Heat Loss Surveys", href: "/services/heat-loss-surveys" }]} />
           <div className="inline-flex items-center gap-2 bg-white/10 text-green-50 px-4 py-1.5 rounded-full text-sm mb-5 backdrop-blur">
             <Award className="w-4 h-4 text-[#c4dd9b]" />
             Heat Geek trained design &bull; MCS certified

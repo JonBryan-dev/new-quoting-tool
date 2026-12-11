@@ -4,6 +4,8 @@ import Image from "next/image";
 import {
   ArrowRight, Award, CalendarCheck, Heart, MapPin, Phone, Shield, Wrench,
 } from "lucide-react";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import { OG_BASE } from "@/lib/og";
 
 const SITE_URL = "https://www.plumbgasrenewables.services";
 
@@ -13,6 +15,7 @@ export const metadata: Metadata = {
     "PG Renewables is run by Jon Bryan and the Stafford team behind PlumbGas Services, trusted local heating engineers since 2003. Gas Safe, MCS accredited and Which? Trusted Traders, now bringing boiler-price heat pumps to Staffordshire.",
   alternates: { canonical: "/about" },
   openGraph: {
+    ...OG_BASE,
     title: "About PG Renewables, Stafford",
     description:
       "The local team bringing properly designed, boiler-price heat pumps to Staffordshire homes.",
@@ -72,11 +75,7 @@ export default function AboutPage() {
       {/* Hero */}
       <section className="bg-gradient-to-br from-[#0c3560] via-[#144E82] to-[#4e7522] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
-          <nav className="text-sm text-blue-200 mb-4">
-            <Link href="/" className="hover:text-white">Home</Link>
-            <span className="mx-2">/</span>
-            <span className="text-white">About</span>
-          </nav>
+          <Breadcrumbs items={[{ label: "About", href: "/about" }]} />
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-4 max-w-3xl">
             The team behind <span className="text-[#c4dd9b]">PG Renewables</span>
           </h1>

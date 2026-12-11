@@ -65,6 +65,48 @@ export const ARTICLE_TOPICS: { slug: string; topic: string }[] = [
     slug: "epc-rating-and-heat-pumps",
     topic: "Heat pumps and your EPC rating: what changes, why it matters when selling or renting a home, and what Staffordshire homeowners should know",
   },
+  // Topics the bigger national installers rank for and we had no page
+  // on (December 2026 review of imsheatpumps.co.uk), in our own voice.
+  {
+    slug: "what-size-heat-pump-do-i-need",
+    topic: "What size heat pump does my house need? Why kW is decided by heat loss rather than bedroom count, typical sizes for Staffordshire terraces, semis and detached homes, and the problems an oversized unit causes",
+  },
+  {
+    slug: "how-does-an-air-source-heat-pump-work",
+    topic: "How an air source heat pump works, explained simply: the refrigerant cycle, why it delivers 3 to 4 units of heat per unit of electricity, and what the outdoor unit, cylinder and controls each do",
+  },
+  {
+    slug: "heat-pump-myths",
+    topic: "Heat pump myths that put Staffordshire homeowners off, and the facts: cold weather, old houses, noise, running costs, radiators, and whether they only suit new builds",
+  },
+  {
+    slug: "heat-pump-electricity-tariffs",
+    topic: "The best electricity tariffs for heat pump owners in the UK: how heat pump tariffs and time-of-use pricing work, and how system settings let you make the most of them",
+  },
+  {
+    slug: "weather-compensation-heat-curve-explained",
+    topic: "Weather compensation and the heat curve explained for heat pump owners: what the settings do, why running lower and longer is cheaper, and signs your curve needs adjusting",
+  },
+  {
+    slug: "how-to-choose-a-heat-pump-installer",
+    topic: "How to choose a heat pump installer: the questions to ask, why a room-by-room heat loss survey matters, MCS certification, warranties, and red flags in a quote",
+  },
+  {
+    slug: "air-source-vs-ground-source-heat-pump",
+    topic: "Air source vs ground source heat pumps for UK homes: how they differ in cost, space, disruption and efficiency, and why air source suits most Staffordshire properties",
+  },
+  {
+    slug: "hybrid-heat-pumps-explained",
+    topic: "Hybrid heat pumps explained: how a heat pump and boiler work together, when a hybrid makes sense, and why the Boiler Upgrade Scheme grant does not cover them",
+  },
+  {
+    slug: "solar-panels-and-heat-pumps",
+    topic: "Solar panels and heat pumps together: how much of a heat pump's electricity solar can realistically cover across a UK year, and what to plan for if you want both",
+  },
+  {
+    slug: "common-heat-pump-problems",
+    topic: "Common air source heat pump problems and what they mean: high bills, lukewarm radiators, frosting and defrost cycles, low pressure and error codes, and which ones need an engineer",
+  },
 ];
 
 // Lazy column additions for article publishing; SeoDraft predates them.

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Phone } from "lucide-react";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import { OG_BASE } from "@/lib/og";
 
 const SITE_URL = "https://www.plumbgasrenewables.services";
 
@@ -10,6 +12,7 @@ export const metadata: Metadata = {
     "2026 heat pump prices in Staffordshire have changed: through Heat Geek's ZeroDisrupt we now install from around £3,000, the same price as a new gas boiler. What's included, what moves the price, and how the £7,500 grant works.",
   alternates: { canonical: "/guides/heat-pump-cost-staffordshire-2026" },
   openGraph: {
+    ...OG_BASE,
     type: "article",
     title: "How much does a heat pump cost in Staffordshire in 2026?",
     description:
@@ -44,11 +47,7 @@ export default function CostGuidePage() {
 
       <section className="bg-gradient-to-br from-[#0c3560] via-[#144E82] to-[#4e7522] text-white">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-18">
-          <nav className="text-sm text-blue-200 mb-4">
-            <Link href="/" className="hover:text-white">Home</Link>
-            <span className="mx-2">/</span>
-            <Link href="/guides" className="hover:text-white">Guides</Link>
-          </nav>
+          <Breadcrumbs items={[{ label: "Guides", href: "/guides" }, { label: "Heat pump costs in Staffordshire (2026)", href: "/guides/heat-pump-cost-staffordshire-2026", hidden: true }]} />
           <p className="text-sm text-blue-200 mb-3">August 2026 &bull; 6 min read</p>
           <h1 className="text-3xl sm:text-4xl font-bold leading-tight">
             How much does a heat pump cost in Staffordshire? (2026 prices)

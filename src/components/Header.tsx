@@ -24,6 +24,7 @@ const GRANT_LINKS = [
 const EXPLORE_LINKS = [
   { href: "/heat-pumps", label: "Areas" },
   { href: "/guides", label: "Guides" },
+  { href: "/faqs", label: "FAQs" },
   { href: "/about", label: "About" },
 ];
 

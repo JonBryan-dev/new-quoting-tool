@@ -8,6 +8,8 @@ import {
 import { towns, getTownBySlug, getNeighbouringTowns } from "@/lib/towns";
 import { getLocalPage } from "@/lib/local-pages";
 import HeatGeekEstimateSection from "@/components/heatgeek/HeatGeekEstimateSection";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import { OG_BASE } from "@/lib/og";
 
 const SITE_URL = "https://www.plumbgasrenewables.services";
 
@@ -62,6 +64,7 @@ export async function generateMetadata({
     description: `Air source heat pump installation in ${town.name} (${town.postcodes.slice(0, 2).join(", ")}). Free heat loss survey, then a fixed price with the £7,500 grant taken off.`,
     alternates: { canonical: `/heat-pumps/${town.slug}` },
     openGraph: {
+      ...OG_BASE,
       title: `Air Source Heat Pumps in ${town.name}, Free Heat Loss Survey`,
       description: `Fixed-price heat pump installation in ${town.name} with the £7,500 government grant already applied. Trusted Staffordshire engineers since 2003.`,
       url: `${SITE_URL}/heat-pumps/${town.slug}`,
@@ -90,6 +93,10 @@ function faqsFor(townName: string, postcodes: string[]) {
     {
       q: `Do heat pumps work in cold weather?`,
       a: `Yes. Modern air source heat pumps deliver full heating output at temperatures well below freezing and operate down to around -20°C, far colder than Staffordshire winters get. The key is correct sizing, which is exactly what the heat loss survey guarantees.`,
+    },
+    {
+      q: `Can a heat pump heat my hot water as well?`,
+      a: `Yes. A heat pump system includes a hot water cylinder sized for your household, so showers and baths work just as they do now. If you have a combi boiler today, the cylinder usually goes in an airing cupboard, loft or garage, and we plan where at your free survey in ${townName}.`,
     },
   ];
 }
@@ -145,15 +152,9 @@ export default async function TownPage({
       {/* Hero */}
       <section className="bg-gradient-to-br from-[#0c3560] via-[#144E82] to-[#4e7522] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
-          <nav className="text-sm text-blue-200 mb-4">
-            <Link href="/" className="hover:text-white">Home</Link>
-            <span className="mx-2">/</span>
-            <Link href="/heat-pumps" className="hover:text-white">Heat Pumps</Link>
-            <span className="mx-2">/</span>
-            <span className="text-white">{town.name}</span>
-          </nav>
+          <Breadcrumbs items={[{ label: "Heat Pumps", href: "/heat-pumps" }, { label: town.name, href: `/heat-pumps/${town.slug}` }]} />
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-4 max-w-3xl">
-            Air source heat pumps in{" "}
+            Air source heat pump installers in{" "}
             <span className="text-[#c4dd9b]">{town.name}</span>
           </h1>
           <p className="text-lg text-blue-100 mb-6 max-w-2xl">

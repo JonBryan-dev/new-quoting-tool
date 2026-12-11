@@ -7,6 +7,8 @@ import {
 import HeatGeekEstimateSection from "@/components/heatgeek/HeatGeekEstimateSection";
 import InstallGallery from "@/components/InstallGallery";
 import { photosFor } from "@/lib/install-photos";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import { OG_BASE } from "@/lib/og";
 
 const SITE_URL = "https://www.plumbgasrenewables.services";
 
@@ -16,6 +18,7 @@ export const metadata: Metadata = {
     "Heat Geek's ZeroDisrupt means we can install a heat pump in Staffordshire from around £3,000, the same price as a new gas boiler. Get an instant estimate.",
   alternates: { canonical: "/zerodisrupt" },
   openGraph: {
+    ...OG_BASE,
     title: "A heat pump for the price of a gas boiler, now in Staffordshire",
     description:
       "ZeroDisrupt by Heat Geek, installed locally by PG Renewables: heat pumps from around £3,000, cheaper to run every month.",
@@ -65,11 +68,7 @@ export default function ZeroDisruptPage() {
       <section className="bg-gradient-to-br from-[#0c3560] via-[#144E82] to-[#4e7522] text-white relative overflow-hidden">
         <div className="absolute -top-24 -right-24 w-96 h-96 bg-white/5 rounded-full" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-22 relative">
-          <nav className="text-sm text-blue-200 mb-4">
-            <Link href="/" className="hover:text-white">Home</Link>
-            <span className="mx-2">/</span>
-            <span className="text-white">ZeroDisrupt</span>
-          </nav>
+          <Breadcrumbs items={[{ label: "ZeroDisrupt", href: "/zerodisrupt" }]} />
           <div className="inline-flex items-center gap-2 bg-[#83b54b] text-[#213311] px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide mb-5">
             <Zap className="w-3.5 h-3.5" />
             New for Staffordshire

@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { ArrowRight, CalendarCheck, MapPin, Phone } from "lucide-react";
 import { getLocalPage } from "@/lib/local-pages";
 import { getNeighbouringTowns, getTownBySlug } from "@/lib/towns";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import { OG_BASE } from "@/lib/og";
 
 const SITE_URL = "https://www.plumbgasrenewables.services";
 
@@ -17,10 +19,11 @@ export function localServiceMetadata(serviceSlug: string, townSlug: string) {
 
   const title = `${page.service.label} in ${town.name}`;
   return {
-    title: `${title} | PlumbGas Renewables`,
+    title,
     description: `${page.service.blurb} Covering ${town.name} and ${town.nearby.slice(0, 3).join(", ")}.`,
     alternates: { canonical: `${page.service.parentPath}/${townSlug}` },
     openGraph: {
+      ...OG_BASE,
       title,
       description: page.service.blurb,
       url: `${SITE_URL}${page.service.parentPath}/${townSlug}`,
@@ -73,15 +76,7 @@ export default function LocalServicePage({
 
       <section className="bg-gradient-to-br from-[#0c3560] via-[#144E82] to-[#4e7522] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
-          <nav className="text-sm text-blue-200 mb-4">
-            <Link href="/" className="hover:text-white">Home</Link>
-            <span className="mx-2">/</span>
-            <Link href={service.parentPath} className="hover:text-white">
-              {service.label}
-            </Link>
-            <span className="mx-2">/</span>
-            <span className="text-white">{town.name}</span>
-          </nav>
+          <Breadcrumbs items={[{ label: service.label, href: service.parentPath }, { label: town.name, href: `${service.parentPath}/${townSlug}` }]} />
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-4 max-w-3xl">
             {service.label} in <span className="text-[#c4dd9b]">{town.name}</span>
           </h1>

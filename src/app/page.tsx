@@ -3,6 +3,7 @@ import {
   ArrowRight, Shield, Star, Award, MapPin, Phone, Leaf,
   PoundSterling, TrendingDown, Thermometer, Ruler, ClipboardCheck,
   Wrench, CalendarCheck, Flame, Volume2, BatteryCharging,
+  Snowflake, Layers, Zap, HelpCircle,
 } from "lucide-react";
 
 import { towns } from "@/lib/towns";
@@ -10,6 +11,50 @@ import HeatGeekEstimateSection from "@/components/heatgeek/HeatGeekEstimateSecti
 import InstallGallery from "@/components/InstallGallery";
 import BackgroundVideo from "@/components/BackgroundVideo";
 import { photosFor } from "@/lib/install-photos";
+import { HOMEPAGE_FAQS, faqPageJsonLd } from "@/lib/faqs";
+
+// What we do, each card linking to its own page. Search engines judge a
+// page partly by how strongly the site links to it, and the homepage is
+// the strongest page we have; before this section the service pages were
+// only reachable from the menu.
+const SERVICES = [
+  {
+    href: "/services/heat-pump-installation",
+    icon: <Thermometer className="w-6 h-6" />,
+    title: "Air source heat pump installation",
+    desc: "MCS-certified installs from Vaillant, Viessmann and Daikin, designed room by room, with the £7,500 grant taken off.",
+  },
+  {
+    href: "/services/heat-loss-surveys",
+    icon: <Ruler className="w-6 h-6" />,
+    title: "Free heat loss surveys",
+    desc: "A 45-minute, room-by-room survey that sizes your heat pump properly and fixes your price.",
+  },
+  {
+    href: "/zerodisrupt",
+    icon: <Zap className="w-6 h-6" />,
+    title: "ZeroDisrupt heat pumps",
+    desc: "A heat pump for the price of a gas boiler, from around £3,000 installed after the grant.",
+  },
+  {
+    href: "/services/heat-pump-servicing",
+    icon: <Wrench className="w-6 h-6" />,
+    title: "Heat pump servicing",
+    desc: "Annual servicing that keeps the manufacturer warranty valid, on any make, whoever installed it.",
+  },
+  {
+    href: "/services/underfloor-heating",
+    icon: <Layers className="w-6 h-6" />,
+    title: "Underfloor heating",
+    desc: "The perfect partner for a heat pump, including low-profile systems over your existing floor.",
+  },
+  {
+    href: "/services/air-conditioning",
+    icon: <Snowflake className="w-6 h-6" />,
+    title: "Air conditioning",
+    desc: "Air-to-air heat pumps that cool in summer and heat efficiently in winter.",
+  },
+];
 
 export default function HomePage() {
   return (
@@ -76,34 +121,31 @@ export default function HomePage() {
       <section className="bg-gray-50 border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6">
-            <div className="flex items-center gap-3">
-              <Shield className="w-8 h-8 text-[#144E82] shrink-0" />
-              <div>
-                <p className="font-semibold text-gray-900 text-sm">MCS &amp; Gas Safe</p>
-                <p className="text-xs text-gray-500">Fully accredited engineers</p>
-              </div>
-            </div>
-            <div className="flex items-center gap-3">
-              <Star className="w-8 h-8 text-[#4e7522] shrink-0" />
-              <div>
-                <p className="font-semibold text-gray-900 text-sm">4.9★ on Trustpilot</p>
-                <p className="text-xs text-gray-500">270+ five-star reviews</p>
-              </div>
-            </div>
-            <div className="flex items-center gap-3">
-              <Award className="w-8 h-8 text-[#4e7522] shrink-0" />
-              <div>
-                <p className="font-semibold text-gray-900 text-sm">Which? Trusted</p>
-                <p className="text-xs text-gray-500">Independently endorsed</p>
-              </div>
-            </div>
-            <div className="flex items-center gap-3">
-              <MapPin className="w-8 h-8 text-[#144E82] shrink-0" />
-              <div>
-                <p className="font-semibold text-gray-900 text-sm">Local Since 2003</p>
-                <p className="text-xs text-gray-500">Covering all Staffordshire</p>
-              </div>
-            </div>
+            {[
+              { href: "/accreditations", icon: <Shield className="w-8 h-8 text-[#144E82] shrink-0" />, title: "MCS & Gas Safe", sub: "Fully accredited engineers" },
+              { href: "https://www.trustpilot.com/review/plumbgas.services", icon: <Star className="w-8 h-8 text-[#4e7522] shrink-0" />, title: "4.9★ on Trustpilot", sub: "270+ five-star reviews" },
+              { href: "/accreditations", icon: <Award className="w-8 h-8 text-[#4e7522] shrink-0" />, title: "Which? Trusted", sub: "Independently endorsed" },
+              { href: "/heat-pumps", icon: <MapPin className="w-8 h-8 text-[#144E82] shrink-0" />, title: "Local Since 2003", sub: "Covering all Staffordshire" },
+            ].map((item) => {
+              const inner = (
+                <>
+                  {item.icon}
+                  <div>
+                    <p className="font-semibold text-gray-900 text-sm">{item.title}</p>
+                    <p className="text-xs text-gray-500">{item.sub}</p>
+                  </div>
+                </>
+              );
+              return item.href.startsWith("http") ? (
+                <a key={item.title} href={item.href} className="flex items-center gap-3 hover:opacity-80 transition-opacity">
+                  {inner}
+                </a>
+              ) : (
+                <Link key={item.title} href={item.href} className="flex items-center gap-3 hover:opacity-80 transition-opacity">
+                  {inner}
+                </Link>
+              );
+            })}
           </div>
         </div>
       </section>
@@ -322,6 +364,40 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Services */}
+      <section id="services" className="bg-white border-y border-gray-100 py-16 sm:py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+              Heat pump installation and more, from one local team
+            </h2>
+            <p className="text-lg text-gray-500 max-w-2xl mx-auto">
+              From the first survey to the annual service, the same Stafford engineers
+              design, install and look after your system.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {SERVICES.map((service) => (
+              <Link
+                key={service.href}
+                href={service.href}
+                className="group bg-white rounded-2xl border border-gray-200 p-6 hover:border-[#4e7522]/40 hover:shadow-md transition-all"
+              >
+                <div className="w-12 h-12 bg-green-50 text-[#4e7522] rounded-xl flex items-center justify-center mb-4">
+                  {service.icon}
+                </div>
+                <h3 className="font-bold text-gray-900 mb-2">{service.title}</h3>
+                <p className="text-sm text-gray-500 mb-4">{service.desc}</p>
+                <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#144E82] group-hover:underline">
+                  Find out more
+                  <ArrowRight className="w-4 h-4" />
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Brands */}
       <section id="brands" className="bg-gray-50 py-16 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -387,6 +463,53 @@ export default function HomePage() {
             Not listed? If you&apos;re in or around Staffordshire, we almost certainly cover you,{" "}
             <a href="tel:07872626573" className="text-[#144E82] underline">give us a ring</a>.
           </p>
+        </div>
+      </section>
+
+      {/* FAQs */}
+      <section id="faqs" className="bg-white border-t border-gray-100 py-16 sm:py-20">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(HOMEPAGE_FAQS)) }}
+        />
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-10">
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+              Heat pump questions we hear every week
+            </h2>
+            <p className="text-lg text-gray-500">
+              Straight answers from the engineers who survey and install them.
+            </p>
+          </div>
+          <div className="space-y-3">
+            {HOMEPAGE_FAQS.map((f) => (
+              <details key={f.id} className="bg-white border border-gray-200 rounded-xl p-4 group">
+                <summary className="font-semibold text-gray-900 cursor-pointer list-none flex justify-between items-center gap-4">
+                  <h3 className="text-base">{f.q}</h3>
+                  <span className="text-gray-400 group-open:rotate-45 transition-transform text-xl leading-none shrink-0">+</span>
+                </summary>
+                <p className="text-gray-600 text-sm mt-3">{f.a}</p>
+                {f.link && (
+                  <Link
+                    href={f.link.href}
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#4e7522] hover:underline mt-3"
+                  >
+                    {f.link.label}
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                )}
+              </details>
+            ))}
+          </div>
+          <div className="text-center mt-8">
+            <Link
+              href="/faqs"
+              className="inline-flex items-center gap-2 text-[#144E82] font-semibold hover:underline"
+            >
+              <HelpCircle className="w-5 h-5" />
+              See all heat pump FAQs
+            </Link>
+          </div>
         </div>
       </section>
 

@@ -5,6 +5,8 @@ import {
   Phone, PoundSterling, TrendingDown,
 } from "lucide-react";
 import LocalAreaLinks from "@/components/LocalAreaLinks";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import { OG_BASE } from "@/lib/og";
 
 const SITE_URL = "https://www.plumbgasrenewables.services";
 
@@ -14,6 +16,7 @@ export const metadata: Metadata = {
     "Off the gas grid in Staffordshire? The Boiler Upgrade Scheme now pays £9,000 towards a heat pump for oil and LPG heated homes, until 31 March 2027. We claim it for you. Book a free survey.",
   alternates: { canonical: "/oil-boiler-grant" },
   openGraph: {
+    ...OG_BASE,
     title: "£9,000 Heat Pump Grant for Oil & LPG Homes",
     description:
       "Staffordshire homes off the gas grid can now get £9,000 towards a heat pump, £1,500 more than mains gas homes. Ends 31 March 2027.",
@@ -79,11 +82,7 @@ export default function OilBoilerGrantPage() {
       {/* Hero */}
       <section className="bg-gradient-to-br from-[#0c3560] via-[#144E82] to-[#4e7522] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
-          <nav className="text-sm text-blue-200 mb-4">
-            <Link href="/" className="hover:text-white">Home</Link>
-            <span className="mx-2">/</span>
-            <span className="text-white">Oil &amp; LPG Grant</span>
-          </nav>
+          <Breadcrumbs items={[{ label: "Oil & LPG Grant", href: "/oil-boiler-grant" }]} />
           <div className="inline-flex items-center gap-2 bg-white/10 text-green-50 px-4 py-1.5 rounded-full text-sm mb-5 backdrop-blur">
             <AlertCircle className="w-4 h-4 text-[#c4dd9b]" />
             Higher rate ends 31 March 2027
