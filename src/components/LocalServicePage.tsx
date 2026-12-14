@@ -16,9 +16,25 @@ export function localServiceMetadata(serviceSlug: string, townSlug: string) {
   if (!page || !town) return { title: "Not found" };
 
   const title = `${page.service.label} in ${town.name}`;
+
+  // These titles were going out at up to 84 characters with the brand name
+  // printed twice, because the suffix is added here and the root layout's
+  // "%s | PlumbGas Renewables" template then added it again. `absolute`
+  // stops the template, and the brand is shortened to the form people
+  // actually search ("pg renewables" ranks at position 2). Where even that
+  // will not fit in 60 characters, the title goes out without it, the same
+  // rule the town pages use.
+  const branded = `${title} | PG Renewables`;
+
+  // The old description ran to 193 characters on every one of these pages.
+  // The blurbs alone are around 130, so the covered towns are only added
+  // while they fit.
+  let description = `${page.service.blurb} Covering ${town.name}.`;
+  if (description.length > 155) description = page.service.blurb;
+
   return {
-    title: `${title} | PlumbGas Renewables`,
-    description: `${page.service.blurb} Covering ${town.name} and ${town.nearby.slice(0, 3).join(", ")}.`,
+    title: { absolute: branded.length <= 60 ? branded : title },
+    description,
     alternates: { canonical: `${page.service.parentPath}/${townSlug}` },
     openGraph: {
       title,

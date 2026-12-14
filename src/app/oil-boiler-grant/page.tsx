@@ -11,7 +11,7 @@ const SITE_URL = "https://www.plumbgasrenewables.services";
 export const metadata: Metadata = {
   title: "£9,000 Oil & LPG Heat Pump Grant | Staffordshire",
   description:
-    "Off the gas grid in Staffordshire? The Boiler Upgrade Scheme now pays £9,000 towards a heat pump for oil and LPG heated homes, until 31 March 2027. We claim it for you. Book a free survey.",
+    "Off the gas grid in Staffordshire? The grant towards a heat pump is £9,000 for oil and LPG heated homes until 31 March 2027, and we claim it for you.",
   alternates: { canonical: "/oil-boiler-grant" },
   openGraph: {
     title: "£9,000 Heat Pump Grant for Oil & LPG Homes",
