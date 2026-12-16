@@ -6,6 +6,8 @@ import {
 } from "lucide-react";
 import { towns } from "@/lib/towns";
 import HeatGeekEstimateSection from "@/components/heatgeek/HeatGeekEstimateSection";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import { OG_BASE } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "Air Source Heat Pump Installers Staffordshire | £7,500 Grant",
@@ -13,6 +15,7 @@ export const metadata: Metadata = {
     "MCS-accredited air source heat pump installers across Staffordshire. Free heat loss survey, then a fixed price with the £7,500 grant taken off.",
   alternates: { canonical: "/heat-pumps" },
   openGraph: {
+    ...OG_BASE,
     title: "Air Source Heat Pump Installation Across Staffordshire",
     description:
       "Free heat loss surveys and fixed-price heat pump installation with the £7,500 grant applied. Local, trusted engineers since 2003.",
@@ -26,11 +29,7 @@ export default function HeatPumpsHubPage() {
       {/* Hero */}
       <section className="bg-gradient-to-br from-[#0c3560] via-[#144E82] to-[#4e7522] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
-          <nav className="text-sm text-blue-200 mb-4">
-            <Link href="/" className="hover:text-white">Home</Link>
-            <span className="mx-2">/</span>
-            <span className="text-white">Heat Pumps</span>
-          </nav>
+          <Breadcrumbs items={[{ label: "Heat Pumps", href: "/heat-pumps" }]} />
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-4 max-w-3xl">
             Air source heat pump installation across{" "}
             <span className="text-[#c4dd9b]">Staffordshire</span>

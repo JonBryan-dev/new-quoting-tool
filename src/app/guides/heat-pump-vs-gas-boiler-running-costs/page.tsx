@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Phone } from "lucide-react";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import { OG_BASE } from "@/lib/og";
 
 const SITE_URL = "https://www.plumbgasrenewables.services";
 
@@ -10,6 +12,7 @@ export const metadata: Metadata = {
     "Does a heat pump actually cost less to run than a gas boiler? The efficiency-vs-unit-price equation explained with worked examples for a typical Staffordshire semi, and the three things that decide whether you save.",
   alternates: { canonical: "/guides/heat-pump-vs-gas-boiler-running-costs" },
   openGraph: {
+    ...OG_BASE,
     type: "article",
     title: "Heat pump vs gas boiler running costs, the honest maths",
     description:
@@ -36,11 +39,7 @@ export default function RunningCostsGuidePage() {
 
       <section className="bg-gradient-to-br from-[#0c3560] via-[#144E82] to-[#4e7522] text-white">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-18">
-          <nav className="text-sm text-blue-200 mb-4">
-            <Link href="/" className="hover:text-white">Home</Link>
-            <span className="mx-2">/</span>
-            <Link href="/guides" className="hover:text-white">Guides</Link>
-          </nav>
+          <Breadcrumbs items={[{ label: "Guides", href: "/guides" }, { label: "Heat pump vs gas boiler running costs", href: "/guides/heat-pump-vs-gas-boiler-running-costs", hidden: true }]} />
           <p className="text-sm text-blue-200 mb-3">August 2026 &bull; 7 min read</p>
           <h1 className="text-3xl sm:text-4xl font-bold leading-tight">
             Heat pump vs gas boiler running costs, the honest maths

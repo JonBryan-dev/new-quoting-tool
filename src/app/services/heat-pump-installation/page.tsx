@@ -8,6 +8,8 @@ import HeatGeekEstimateSection from "@/components/heatgeek/HeatGeekEstimateSecti
 import InstallGallery from "@/components/InstallGallery";
 import BackgroundVideo from "@/components/BackgroundVideo";
 import { photosFor } from "@/lib/install-photos";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import { OG_BASE } from "@/lib/og";
 
 const SITE_URL = "https://www.plumbgasrenewables.services";
 
@@ -17,6 +19,7 @@ export const metadata: Metadata = {
     "MCS-certified air source heat pump installation across Staffordshire. Free heat loss survey first, then a fixed price with the £7,500 grant taken off.",
   alternates: { canonical: "/services/heat-pump-installation" },
   openGraph: {
+    ...OG_BASE,
     title: "Air Source Heat Pump Installation in Staffordshire",
     description:
       "Survey-first, MCS-certified heat pump installation with the £7,500 grant handled for you.",
@@ -114,13 +117,7 @@ export default function HeatPumpInstallationPage() {
       {/* Hero */}
       <section className="bg-gradient-to-br from-[#0c3560] via-[#144E82] to-[#4e7522] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
-          <nav className="text-sm text-blue-200 mb-4">
-            <Link href="/" className="hover:text-white">Home</Link>
-            <span className="mx-2">/</span>
-            <Link href="/services" className="hover:text-white">Services</Link>
-            <span className="mx-2">/</span>
-            <span className="text-white">Heat Pump Installation</span>
-          </nav>
+          <Breadcrumbs items={[{ label: "Services", href: "/services" }, { label: "Heat Pump Installation", href: "/services/heat-pump-installation" }]} />
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-4 max-w-3xl">
             Air source heat pump installation,{" "}
             <span className="text-[#c4dd9b]">done properly</span>

@@ -5,6 +5,8 @@ import {
   PoundSterling, ShieldCheck, X,
 } from "lucide-react";
 import HeatGeekEstimateSection from "@/components/heatgeek/HeatGeekEstimateSection";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import { OG_BASE } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "£7,500 Boiler Upgrade Scheme Grant Explained | Staffordshire",
@@ -12,6 +14,7 @@ export const metadata: Metadata = {
     "Who qualifies for the £7,500 Boiler Upgrade Scheme heat pump grant, how it works, and how we claim it for you so it comes straight off your quote.",
   alternates: { canonical: "/boiler-upgrade-scheme" },
   openGraph: {
+    ...OG_BASE,
     title: "The £7,500 Heat Pump Grant, Explained Simply",
     description:
       "Who qualifies for the Boiler Upgrade Scheme, what it covers, and how Staffordshire homeowners get it taken straight off their heat pump quote.",
@@ -67,11 +70,7 @@ export default function BoilerUpgradeSchemePage() {
       {/* Hero */}
       <section className="bg-gradient-to-br from-[#0c3560] via-[#144E82] to-[#4e7522] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
-          <nav className="text-sm text-blue-200 mb-4">
-            <Link href="/" className="hover:text-white">Home</Link>
-            <span className="mx-2">/</span>
-            <span className="text-white">Boiler Upgrade Scheme</span>
-          </nav>
+          <Breadcrumbs items={[{ label: "Boiler Upgrade Scheme", href: "/boiler-upgrade-scheme" }]} />
           <div className="inline-flex items-center gap-2 bg-white/10 text-green-50 px-4 py-1.5 rounded-full text-sm mb-5 backdrop-blur">
             <PoundSterling className="w-4 h-4 text-[#c4dd9b]" />
             Government grant &bull; Funded until 2028

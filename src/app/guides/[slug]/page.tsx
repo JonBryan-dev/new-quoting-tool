@@ -5,6 +5,7 @@ import { ArrowRight, CalendarCheck } from "lucide-react";
 import { getDb } from "@/lib/db";
 import { ensureArticleColumns } from "@/lib/seo-content";
 import { MarkdownArticle } from "@/lib/markdown";
+import Breadcrumbs from "@/components/Breadcrumbs";
 
 // DB-published guide articles (approved SeoDraft rows). Hand-written
 // guides have their own static routes, which take precedence over this
@@ -34,7 +35,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const article = await getArticle(slug);
-  if (!article) return { title: "Guide not found | PlumbGas Renewables" };
+  if (!article) return { title: "Guide not found" };
   return {
     title: `${article.title} | PlumbGas Renewables`,
     description: article.metaDescription || undefined,
@@ -85,11 +86,7 @@ export default async function GuideArticlePage({
 
       <section className="bg-gradient-to-br from-[#0c3560] via-[#144E82] to-[#4e7522] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
-          <nav className="text-sm text-blue-200 mb-4">
-            <Link href="/" className="hover:text-white">Home</Link>
-            <span className="mx-2">/</span>
-            <Link href="/guides" className="hover:text-white">Guides</Link>
-          </nav>
+          <Breadcrumbs items={[{ label: "Guides", href: "/guides" }, { label: article.title, href: `/guides/${slug}`, hidden: true }]} />
           <h1 className="text-3xl sm:text-4xl font-bold leading-tight mb-3 max-w-3xl">
             {article.title}
           </h1>

@@ -4,6 +4,8 @@ import {
   ArrowRight, Check, Home, Phone, PoundSterling, Snowflake, Sun, Volume2,
 } from "lucide-react";
 import LocalAreaLinks from "@/components/LocalAreaLinks";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import { OG_BASE } from "@/lib/og";
 
 const SITE_URL = "https://www.plumbgasrenewables.services";
 
@@ -13,6 +15,7 @@ export const metadata: Metadata = {
     "Home air conditioning across Stafford, Cannock, Lichfield and Staffordshire. Cools in summer, heats in winter, sized properly for the room. Free quote.",
   alternates: { canonical: "/services/air-conditioning" },
   openGraph: {
+    ...OG_BASE,
     title: "Home Air Conditioning in Staffordshire",
     description:
       "Air conditioning that cools in summer and heats efficiently in winter, installed across Staffordshire.",
@@ -81,13 +84,7 @@ export default function AirConditioningPage() {
       {/* Hero */}
       <section className="bg-gradient-to-br from-[#0c3560] via-[#144E82] to-[#4e7522] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
-          <nav className="text-sm text-blue-200 mb-4">
-            <Link href="/" className="hover:text-white">Home</Link>
-            <span className="mx-2">/</span>
-            <Link href="/services" className="hover:text-white">Services</Link>
-            <span className="mx-2">/</span>
-            <span className="text-white">Air Conditioning</span>
-          </nav>
+          <Breadcrumbs items={[{ label: "Services", href: "/services" }, { label: "Air Conditioning", href: "/services/air-conditioning" }]} />
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-4 max-w-3xl">
             Air conditioning in{" "}
             <span className="text-[#c4dd9b]">Stafford &amp; Staffordshire</span>

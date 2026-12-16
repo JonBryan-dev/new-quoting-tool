@@ -4,6 +4,8 @@ import {
   ArrowRight, Check, Layers, Phone, Ruler, Thermometer,
   TrendingDown, Waves,
 } from "lucide-react";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import { OG_BASE } from "@/lib/og";
 
 const SITE_URL = "https://www.plumbgasrenewables.services";
 
@@ -13,6 +15,7 @@ export const metadata: Metadata = {
     "Wet underfloor heating design and installation across Staffordshire, new builds, extensions, renovations and retrofit overlay systems. The perfect partner for a heat pump. Designed and installed by local MCS accredited engineers.",
   alternates: { canonical: "/services/underfloor-heating" },
   openGraph: {
+    ...OG_BASE,
     title: "Underfloor Heating Installation in Staffordshire",
     description:
       "Wet UFH for new floors, extensions and retrofits, designed properly, installed by the local heat pump specialists.",
@@ -77,13 +80,7 @@ export default function UnderfloorHeatingPage() {
       {/* Hero */}
       <section className="bg-gradient-to-br from-[#0c3560] via-[#144E82] to-[#4e7522] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
-          <nav className="text-sm text-blue-200 mb-4">
-            <Link href="/" className="hover:text-white">Home</Link>
-            <span className="mx-2">/</span>
-            <Link href="/services" className="hover:text-white">Services</Link>
-            <span className="mx-2">/</span>
-            <span className="text-white">Underfloor Heating</span>
-          </nav>
+          <Breadcrumbs items={[{ label: "Services", href: "/services" }, { label: "Underfloor Heating", href: "/services/underfloor-heating" }]} />
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-4 max-w-3xl">
             Underfloor heating,{" "}
             <span className="text-[#c4dd9b]">designed like a heating system</span>

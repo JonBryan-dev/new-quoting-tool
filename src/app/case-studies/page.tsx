@@ -4,6 +4,7 @@ import {
   ArrowRight, BarChart3, Gauge, LineChart, MapPin, Phone, Thermometer,
 } from "lucide-react";
 import { caseStudies } from "@/lib/case-studies";
+import Breadcrumbs from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
   title: "Heat Pump Case Studies & Real Performance Data | Staffordshire",
@@ -17,11 +18,7 @@ export default function CaseStudiesPage() {
     <div>
       <section className="bg-gradient-to-br from-[#0c3560] via-[#144E82] to-[#4e7522] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
-          <nav className="text-sm text-blue-200 mb-4">
-            <Link href="/" className="hover:text-white">Home</Link>
-            <span className="mx-2">/</span>
-            <span className="text-white">Case Studies</span>
-          </nav>
+          <Breadcrumbs items={[{ label: "Case Studies", href: "/case-studies" }]} />
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-4 max-w-3xl">
             Real installs.{" "}
             <span className="text-[#c4dd9b]">Real numbers.</span>

@@ -42,6 +42,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    images: ["/opengraph-image"],
     title: "Air Source Heat Pumps Staffordshire | Free Heat Loss Survey",
     description:
       "Free heat loss surveys and heat pump installation across Staffordshire with the £7,500 grant handled for you.",
@@ -49,14 +50,44 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
+    // Let Google show full-length snippets and large image and video
+    // previews, rather than its cautious defaults.
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-snippet": -1,
+      "max-image-preview": "large",
+      "max-video-preview": -1,
+    },
   },
+};
+
+// Names the site and ties it to the business below by @id, so Google
+// reads the pages, the business and the brand name as one entity.
+const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": `${SITE_URL}/#website`,
+  name: "PlumbGas Renewables",
+  alternateName: "PG Renewables",
+  url: SITE_URL,
+  inLanguage: "en-GB",
+  publisher: { "@id": `${SITE_URL}/#business` },
 };
 
 const localBusinessJsonLd = {
   "@context": "https://schema.org",
   "@type": "HVACBusiness",
+  "@id": `${SITE_URL}/#business`,
   name: "PlumbGas Renewables",
+  alternateName: "PG Renewables",
   url: SITE_URL,
+  logo: `${SITE_URL}/pg-renewables-logo.svg`,
+  image: [
+    `${SITE_URL}/install-heat-pump-brick-garden.jpg`,
+    `${SITE_URL}/install-heat-pump-passage.jpg`,
+    `${SITE_URL}/install-cylinder-plant-room.jpg`,
+  ],
   telephone: "+447872626573",
   email: "info@plumbgasrenewables.services",
   founder: { "@type": "Person", name: "Jon Bryan" },
@@ -119,8 +150,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en-GB">
       <body className={`${ubuntu.variable} antialiased font-sans`}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }}
