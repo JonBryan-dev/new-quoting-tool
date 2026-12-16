@@ -1,46 +1,45 @@
-Week of 2026-12-07
+Week of 2026-12-14
 
-Morning Jon. All figures below are the last 28 days, as explained last week.
+Morning Jon. Figures are the last 28 days.
 
-STAFFORD AND THE SERVICE PAGES ARE SHOWING UP
+BEST CLICKS YET, BUT NO ENQUIRIES
 
-Your Stafford heat pump page appeared 181 times at position 18, the first time
-it has shown in the top ten pages. Heat pump installation is now the busiest
-service page at 236 appearances, and Lichfield holds 115 at position 21. The
-home page took 6 of the 15 clicks from 372 appearances.
+Twenty two clicks, up from 15, and 11 of them to the home page from 444
+appearances. Visits rose again, 173 to 209. Your own name is working: "PG
+Renewables" brought 3 clicks at position 2.
 
-Visits jumped from 126 to 173 and visitors from 119 to 168, the first real rise
-since October. One enquiry in the 28 days.
+The flip side is no enquiries at all in the 28 days, down from one. One month
+means little at these numbers, but visits are climbing while enquiries are
+not, and the fix is more likely the Google Business Profile than anything in
+the code.
 
-NEW: PEOPLE ARE SEARCHING FOR AIR CONDITIONING
+AIR CONDITIONING HAS DOUBLED AGAIN
 
-A cluster appeared that was not there before: air conditioning Cannock,
-Lichfield, Uttoxeter, and an air con recharge in Newcastle under Lyme. Small
-numbers so far and poor positions, around 60. You already have air con pages
-for Cannock and Lichfield, so the demand has somewhere to land.
+Cannock 12 appearances, Lichfield 6, Uttoxeter 5, plus searches for air
+conditioning installers by name in all three and companies in Burton. Your
+Stafford air con page took 2 clicks from 3 appearances at position 2, the best
+converting page you have. Cannock and Lichfield have pages but sit at 57.
+Uttoxeter and Burton have none and look worth adding, which needs to be a
+normal job rather than one of these automatic runs.
 
 WHAT I CHANGED
 
-Five more descriptions that Google was cutting off: air conditioning, the heat
-pump hub, boiler servicing, ZeroDisrupt and the services page. The air con one
-now names Cannock and Lichfield, where this week's searches came from. Six
-pages still need the same and I will keep working through them. One correction:
-I said about a dozen last week, the true figure is six, because my check had
-counted social media titles that do not affect Google.
+I found a real fault. Every one of your 13 local pages was sending Google a
+title with your brand name printed twice, 84 characters long, so it was being
+chopped off. I checked the live page to be sure rather than guess. All 13 are
+now under 60 characters and use "PG Renewables", the name people actually
+search. Their descriptions were 193 characters too, now under 155. Also
+shortened the oil grant description.
 
 BACKLINK MOVES THIS WEEK
 
-1. Octopus Energy. You list them as a partner, and they publish installer
-listings:
-"Hi, I'm Jon at PG Renewables, an MCS heat pump installer in Staffordshire and
-an Octopus partner. Are we listed in your installer directory? Happy to supply
-details. https://www.plumbgasrenewables.services"
+1. Your air con manufacturer, Daikin or Mitsubishi, lists approved installers:
+"Hi, I'm Jon at PG Renewables, installing air conditioning and heat pumps
+across Staffordshire. Are we listed in your find an installer directory? Happy
+to send our accreditations. https://www.plumbgasrenewables.services"
 
-2. Swap links with one trade you already work alongside, an electrician or EPC
-assessor. Two sentences on each other's sites, takes one phone call, and it is
-a proper local link.
+2. Staffordshire Chamber of Commerce. A membership listing is a solid local
+link and puts you in front of commercial air con work.
 
-Seven drafts still waiting, none new since 28 October because that job times
-out. Still happy to fix it on your say-so.
-
-Still no AI answers figure: Search Console, Performance, Generative AI.
+Seven drafts still waiting, none new since 28 October, that job still times
+out. Still no AI answers figure: Search Console, Performance, Generative AI.
