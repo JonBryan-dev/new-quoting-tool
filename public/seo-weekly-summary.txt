@@ -1,45 +1,46 @@
-Week of 2026-12-14
+Week of 2026-12-21
 
 Morning Jon. Figures are the last 28 days.
 
-BEST CLICKS YET, BUT NO ENQUIRIES
+AIR CONDITIONING HAS TRIPLED IN THREE WEEKS
 
-Twenty two clicks, up from 15, and 11 of them to the home page from 444
-appearances. Visits rose again, 173 to 209. Your own name is working: "PG
-Renewables" brought 3 clicks at position 2.
+Cannock 26 appearances, Lichfield 15, Uttoxeter 10, recharging in Newcastle 8,
+Burton 6. Three weeks ago the lot was 15. Your Stafford air con page still
+takes 2 clicks from 3 appearances at position 2, the best converting page you
+have. The others sit at 56 to 60, seen and skipped.
 
-The flip side is no enquiries at all in the 28 days, down from one. One month
-means little at these numbers, but visits are climbing while enquiries are
-not, and the fix is more likely the Google Business Profile than anything in
-the code.
+YOUR OWN NAME IS WORKING
 
-AIR CONDITIONING HAS DOUBLED AGAIN
+"PG Renewables" brought 5 clicks at position 2, up from 3 and before that 1.
+People are starting to search for you directly, which is the most valuable
+search there is. Twenty clicks in total, 10 of them to the home page from 466
+appearances. Visits 209 to 227, and 2 enquiries after none last month.
 
-Cannock 12 appearances, Lichfield 6, Uttoxeter 5, plus searches for air
-conditioning installers by name in all three and companies in Burton. Your
-Stafford air con page took 2 clicks from 3 appearances at position 2, the best
-converting page you have. Cannock and Lichfield have pages but sit at 57.
-Uttoxeter and Burton have none and look worth adding, which needs to be a
-normal job rather than one of these automatic runs.
+One thing that looks bad but is not: average positions dropped, the home page
+from 27 to 33. That is Google showing you for far more searches, including
+ones you rank poorly for, which drags the average down. The grant page alone
+went 183 appearances to 295.
+
+Also new, searches from the Wolverhampton side: Bilston 15, Perton 14, Codsall
+5, Tettenhall 4. The last three are practically on your doorstep.
 
 WHAT I CHANGED
 
-I found a real fault. Every one of your 13 local pages was sending Google a
-title with your brand name printed twice, 84 characters long, so it was being
-chopped off. I checked the live page to be sure rather than guess. All 13 are
-now under 60 characters and use "PG Renewables", the name people actually
-search. Their descriptions were 193 characters too, now under 155. Also
-shortened the oil grant description.
+Your home page did not mention air conditioning anywhere, despite being your
+strongest page while air con is your fastest growing demand. It now has an air
+conditioning panel, same style as the boiler one.
 
 BACKLINK MOVES THIS WEEK
 
-1. Your air con manufacturer, Daikin or Mitsubishi, lists approved installers:
-"Hi, I'm Jon at PG Renewables, installing air conditioning and heat pumps
-across Staffordshire. Are we listed in your find an installer directory? Happy
-to send our accreditations. https://www.plumbgasrenewables.services"
+1. Estate and letting agents in Stafford, Cannock and Lichfield. Many keep a
+trusted trades page, and they deal with landlords who need both heating and
+air con:
+"Hi, I'm Jon at PG Renewables, Gas Safe and MCS, covering heating, heat pumps
+and air conditioning across Staffordshire. Do you keep a list of recommended
+trades for landlords? https://www.plumbgasrenewables.services"
 
-2. Staffordshire Chamber of Commerce. A membership listing is a solid local
-link and puts you in front of commercial air con work.
+2. Sponsor a local club shirt or hoarding. Most put sponsors on their website,
+which is a genuine local link for not much money.
 
 Seven drafts still waiting, none new since 28 October, that job still times
 out. Still no AI answers figure: Search Console, Performance, Generative AI.

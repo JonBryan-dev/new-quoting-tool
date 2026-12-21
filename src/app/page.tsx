@@ -2,7 +2,7 @@ import Link from "next/link";
 import {
   ArrowRight, Shield, Star, Award, MapPin, Phone, Leaf,
   PoundSterling, TrendingDown, Thermometer, Ruler, ClipboardCheck,
-  Wrench, CalendarCheck, Flame, Volume2, BatteryCharging,
+  Wrench, CalendarCheck, Flame, Volume2, BatteryCharging, Snowflake,
 } from "lucide-react";
 
 import { towns } from "@/lib/towns";
@@ -413,6 +413,31 @@ export default function HomePage() {
               className="inline-flex items-center gap-2 bg-[#144E82] hover:bg-[#0e3a63] text-white px-6 py-3 rounded-xl font-semibold transition-colors whitespace-nowrap"
             >
               Boiler Quotes
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+
+          <div className="mt-4 bg-white rounded-2xl border border-gray-200 p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+            <div className="flex items-start gap-4">
+              <div className="w-12 h-12 bg-blue-50 text-[#144E82] rounded-xl flex items-center justify-center shrink-0">
+                <Snowflake className="w-6 h-6" />
+              </div>
+              <div>
+                <h3 className="text-lg font-bold text-gray-900 mb-1">
+                  We fit air conditioning too
+                </h3>
+                <p className="text-sm text-gray-500 max-w-xl">
+                  Units that cool in summer and heat efficiently in winter, sized
+                  properly for the room. Stafford, Stone, Cannock, Lichfield and
+                  Tamworth, and the rest of Staffordshire.
+                </p>
+              </div>
+            </div>
+            <Link
+              href="/services/air-conditioning"
+              className="inline-flex items-center gap-2 bg-[#144E82] hover:bg-[#0e3a63] text-white px-6 py-3 rounded-xl font-semibold transition-colors whitespace-nowrap"
+            >
+              Air Conditioning
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
