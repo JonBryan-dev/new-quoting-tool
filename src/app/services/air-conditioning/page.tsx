@@ -53,7 +53,7 @@ export default function AirConditioningPage() {
     "@type": "Service",
     name: "Air Conditioning Installation",
     serviceType: "Air conditioning and air-to-air heat pump installation",
-    areaServed: ["Stafford", "Stone", "Staffordshire"],
+    areaServed: ["Stafford", "Stone", "Cannock", "Lichfield", "Tamworth", "Staffordshire"],
     provider: {
       "@type": "HVACBusiness",
       name: "PlumbGas Renewables",

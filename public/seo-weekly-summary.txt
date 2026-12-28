@@ -1,46 +1,46 @@
-Week of 2026-12-21
+Week of 2026-12-28
 
-Morning Jon. Figures are the last 28 days.
+Morning Jon. Last 28 days, and there is a question for you below that matters
+more than anything else this week.
 
-AIR CONDITIONING HAS TRIPLED IN THREE WEEKS
+AIR CONDITIONING HAS TAKEN OVER YOUR SEARCHES
 
-Cannock 26 appearances, Lichfield 15, Uttoxeter 10, recharging in Newcastle 8,
-Burton 6. Three weeks ago the lot was 15. Your Stafford air con page still
-takes 2 clicks from 3 appearances at position 2, the best converting page you
-have. The others sit at 56 to 60, seen and skipped.
+Of the top 25 searches you appeared for, 24 are air conditioning. Cannock 27
+appearances, Lichfield 24, Staffordshire 14, recharging in Newcastle 16,
+installers in Lichfield 13. Your Stafford air con page went from 3 appearances
+to 170 in a week.
 
-YOUR OWN NAME IS WORKING
+Here is the thing. Roughly a third of that demand is not installation but
+repair, servicing and re-gassing: repair in Stafford 10, servicing in Stafford
+10, servicing in Lichfield 5, maintenance across Staffordshire 4, plus the
+recharging one. Your air con page only covers installing new units, so for all
+of those you appear and are no use.
 
-"PG Renewables" brought 5 clicks at position 2, up from 3 and before that 1.
-People are starting to search for you directly, which is the most valuable
-search there is. Twenty clicks in total, 10 of them to the home page from 466
-appearances. Visits 209 to 227, and 2 enquiries after none last month.
+So: do you service, repair and re-gas air conditioning, and do you hold F-Gas
+certification? I have deliberately written nothing claiming you do, because I
+cannot confirm it and re-gassing legally needs F-Gas. If you do, it is the
+biggest win on the table and I can act next week.
 
-One thing that looks bad but is not: average positions dropped, the home page
-from 27 to 33. That is Google showing you for far more searches, including
-ones you rank poorly for, which drags the average down. The grant page alone
-went 183 appearances to 295.
+Worth knowing: Burntwood sits at position 15 and 18, your best air con
+positions anywhere, with no Burntwood page.
 
-Also new, searches from the Wolverhampton side: Bilston 15, Perton 14, Codsall
-5, Tettenhall 4. The last three are practically on your doorstep.
+Elsewhere, the home page took 12 clicks from 441 appearances, "PG Renewables"
+6 clicks at position 2, 22 clicks all in. Visits 227 to 264. Two enquiries.
 
 WHAT I CHANGED
 
-Your home page did not mention air conditioning anywhere, despite being your
-strongest page while air con is your fastest growing demand. It now has an air
-conditioning panel, same style as the boiler one.
+One small thing. Cannock, Lichfield and Tamworth are now listed as covered
+areas in the air con page data, since they already have their own pages. I
+held off doing more until you answer the question above.
 
 BACKLINK MOVES THIS WEEK
 
-1. Estate and letting agents in Stafford, Cannock and Lichfield. Many keep a
-trusted trades page, and they deal with landlords who need both heating and
-air con:
-"Hi, I'm Jon at PG Renewables, Gas Safe and MCS, covering heating, heat pumps
-and air conditioning across Staffordshire. Do you keep a list of recommended
-trades for landlords? https://www.plumbgasrenewables.services"
+1. Burntwood and Lichfield District business directories. You already rank 15
+there, so a local link should push it.
 
-2. Sponsor a local club shirt or hoarding. Most put sponsors on their website,
-which is a genuine local link for not much money.
+2. Ask one air con customer with a website for a line and a link:
+"Hi, would you mind adding a line about the air conditioning we fitted, with a
+link to https://www.plumbgasrenewables.services? Happy to return the favour."
 
 Seven drafts still waiting, none new since 28 October, that job still times
 out. Still no AI answers figure: Search Console, Performance, Generative AI.
